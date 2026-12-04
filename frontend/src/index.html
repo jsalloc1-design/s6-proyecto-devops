@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Documentos de Consulta</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div>
+      <p class="sobretitulo" id="unidad">Unidad Administrativa</p>
+      <h1>Catálogo de Documentos de Consulta</h1>
+      <p class="bajada">Una sola versión vigente para todas las personas. Datos simulados.</p>
+    </div>
+    <div class="estado" id="estado" aria-live="polite">
+      <span class="punto" id="estado-punto"></span>
+      <div>
+        <strong id="estado-texto">Verificando servicio…</strong>
+        <small id="estado-detalle">Consultando /health</small>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="controles">
+      <input type="search" id="busqueda" placeholder="Buscar por título o código (ej. vacaciones, DOC-003)" aria-label="Buscar documento">
+      <div class="categorias" id="categorias" role="group" aria-label="Filtrar por categoría"></div>
+    </section>
+
+    <p class="resumen" id="resumen">Cargando catálogo…</p>
+
+    <table class="tabla">
+      <thead>
+        <tr><th>Código</th><th>Título</th><th>Categoría</th><th>Versión</th><th>Actualizado</th><th>Estado</th></tr>
+      </thead>
+      <tbody id="filas"></tbody>
+    </table>
+  </main>
+
+  <footer class="pie">
+    <span>Flujo: Navegador → frontend (Nginx :8080) → api (Flask :5000, red interna)</span>
+    <span id="origen"></span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

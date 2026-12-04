@@ -1,0 +1,24 @@
+# Variables de entorno reales (pueden contener credenciales)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Logs y artefactos locales
+*.log
+logs/
+*.tar
+*.tar.gz
+
+# Editores / sistema operativo
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
