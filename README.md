@@ -145,3 +145,19 @@ docker compose down -v       # además elimina el volumen s6_api_logs
 | `port is already allocated` | 8080 ocupado | Cambiar `FRONTEND_PORT` en `.env` |
 | `env_file ... not found` | Compose antiguo | Actualizar Docker Desktop o crear `.env` |
 | Frontend no inicia | API aún no está `healthy` | Revisar `docker compose logs api` |
+
+## Evidencias
+
+La carpeta [`evidencias/`](evidencias/) contiene las capturas y salidas reales obtenidas en el equipo local y en GitHub Actions:
+
+| Archivo | Contenido |
+|---|---|
+| `01_arquitectura.png` | Diagrama lógico de la arquitectura |
+| `02b_log_validacion_compose.png` | Validación de `compose.yaml` en el pipeline |
+| `03b_historial_commits.png` | Historial de commits del repositorio |
+| `04a_resumen_fallido.png`, `04b_log_fallido.png` | Ejecución #1 fallida (502 por `localhost`) |
+| `04c` a `04f` | Ejecución #2 exitosa: historial, resumen, pruebas de integración y deploy simulado |
+| `05a_docker_desktop_ps.png` | Contenedores en ejecución y `healthy` |
+| `05b_navegador_catalogo.png` | Interfaz en http://localhost:8080 con datos de la API |
+| `05c_detencion.png` | Detención ordenada con `docker compose down` |
+| `terminal/*.txt` | Salidas de `docker compose config`, `up`, `ps`, `curl`, logs y `down` |

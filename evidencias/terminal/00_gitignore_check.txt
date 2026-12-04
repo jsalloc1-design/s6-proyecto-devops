@@ -1,0 +1,7 @@
+PS> git check-ignore -v .env ; git ls-files | Select-String env
+.gitignore:2:.env	.env
+
+.env.example
+
+
+

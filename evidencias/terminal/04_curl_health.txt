@@ -1,0 +1,11 @@
+PS> curl -i http://localhost:8080/health
+HTTP/1.1 200 OK
+Server: nginx
+Date: Fri, 04 Dec 2026 18:55:28 GMT
+Content-Type: application/json
+Content-Length: 184
+Connection: keep-alive
+X-Servido-Por: api:5000 (red Docker Compose)
+
+{"activo_desde":"2026-12-04T18:55:01+00:00","documentos_cargados":10,"entorno":"desarrollo","servicio":"api-catalogo","status":"ok","unidad":"Unidad Administrativa","version":"1.0.0"}
+

@@ -1,0 +1,18 @@
+PS> docker compose down
+docker :  Container s6-catalogo-frontend Stopping 
+En C:\Users\ashle\Documents\s6-workflow-temp\detener.ps1: 11 Carácter: 33
++ Guardar "11_compose_down.txt" { docker compose down } "docker compose ...
++                                 ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container s6-c...ntend Stopping :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container s6-catalogo-frontend Stopped 
+ Container s6-catalogo-frontend Removing 
+ Container s6-catalogo-frontend Removed 
+ Container s6-catalogo-api Stopping 
+ Container s6-catalogo-api Stopped 
+ Container s6-catalogo-api Removing 
+ Container s6-catalogo-api Removed 
+ Network s6_red_catalogo Removing 
+ Network s6_red_catalogo Removed 
+

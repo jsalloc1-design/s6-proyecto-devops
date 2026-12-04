@@ -1,0 +1,5 @@
+PS> docker compose ps
+NAME                   IMAGE                        COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+s6-catalogo-api        s6-catalogo-api:local        "sh -c 'gunicorn --bΓÇª"   api        30 seconds ago   Up 26 seconds (healthy)   5000/tcp
+s6-catalogo-frontend   s6-catalogo-frontend:local   "/docker-entrypoint.ΓÇª"   frontend   27 seconds ago   Up 20 seconds (healthy)   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp
+

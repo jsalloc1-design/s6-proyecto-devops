@@ -1,0 +1,5 @@
+PS> docker volume ls ; tail del log persistido en el volumen
+DRIVER    VOLUME NAME
+local     s6_api_logs
+2026-12-04 18:55:28,292 [INFO] GET /api/documentos?categoria=Formularios -> 200
+

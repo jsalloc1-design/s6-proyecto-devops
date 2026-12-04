@@ -1,0 +1,11 @@
+PS> curl -i http://localhost:8080/api/documentos?categoria=Formularios
+HTTP/1.1 200 OK
+Server: nginx
+Date: Fri, 04 Dec 2026 18:55:28 GMT
+Content-Type: application/json
+Content-Length: 446
+Connection: keep-alive
+X-Servido-Por: api:5000 (red Docker Compose)
+
+{"documentos":[{"actualizado":"2026-08-21","categoria":"Formularios","codigo":"DOC-003","responsable":"Área de Personas","titulo":"Formulario de solicitud de vacaciones","version":"1.4","vigente":true},{"actualizado":"2026-07-11","categoria":"Formularios","codigo":"DOC-006","responsable":"Área de Personas","titulo":"Formulario de solicitud de cometido funcionario","version":"2.3","vigente":true}],"total":2,"unidad":"Unidad Administrativa"}
+

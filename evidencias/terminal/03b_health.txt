@@ -1,0 +1,4 @@
+PS> docker inspect (estado de healthchecks)
+/s6-catalogo-api -> healthy (reinicio: unless-stopped)
+/s6-catalogo-frontend -> healthy (reinicio: unless-stopped)
+

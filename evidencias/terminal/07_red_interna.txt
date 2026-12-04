@@ -1,0 +1,7 @@
+PS> docker compose exec frontend wget -qO- http://api:5000/health ; docker network inspect s6_red_catalogo
+{"activo_desde":"2026-12-04T18:55:01+00:00","documentos_cargados":10,"entorno":"desarrollo","servicio":"api-catalogo","status":"ok","unidad":"Unidad Administrativa","version":"1.0.0"}
+
+s6-catalogo-frontend 172.19.0.3/16
+s6-catalogo-api 172.19.0.2/16
+
+

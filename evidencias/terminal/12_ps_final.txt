@@ -1,0 +1,4 @@
+PS> docker compose ps -a (después de down)
+NAME      IMAGE     COMMAND   SERVICE   CREATED   STATUS    PORTS
+Contenedores activos del proyecto: 0
+

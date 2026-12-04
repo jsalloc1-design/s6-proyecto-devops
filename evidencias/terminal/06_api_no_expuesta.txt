@@ -1,0 +1,3 @@
+PS> curl http://localhost:5000/health
+Codigo de salida curl: 7 (distinto de 0 = la API NO esta expuesta al anfitrion)
+

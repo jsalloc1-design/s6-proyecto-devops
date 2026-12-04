@@ -1,0 +1,45 @@
+PS> tree /F (estructura del proyecto)
+Listado de rutas de carpetas para el volumen Windows-SSD
+El número de serie del volumen es CACC-8812
+C:.
+|   .dockerignore
+|   .env
+|   .env.example
+|   .gitattributes
+|   .gitignore
+|   compose.yaml
+|   README.md
+|   
++---.github
+|   \---workflows
+|           ci-pipeline.yml
+|           
++---api
+|   |   Dockerfile
+|   |   requirements-dev.txt
+|   |   requirements.txt
+|   |   
+|   +---src
+|   |       app.py
+|   |       datos.py
+|   |       
+|   \---tests
+|           smoke_test.sh
+|           test_api.py
+|           
++---config
+|   \---nginx
+|           default.conf
+|           
++---evidencias
+|       .gitkeep
+|       
+\---frontend
+    |   Dockerfile
+    |   
+    \---src
+            app.js
+            index.html
+            styles.css
+            
+

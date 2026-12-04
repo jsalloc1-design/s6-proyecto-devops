@@ -1,0 +1,5 @@
+PS> git log --oneline
+39c27ef (HEAD -> main, origin/main) ci: corrige version de trivy-action y actualiza acciones a Node 24
+dde8778 fix(nginx): proxy hacia el servicio api:5000 en lugar de localhost (corrige 502 en CI)
+a88d161 Estructura inicial: API Flask, frontend Nginx, compose.yaml y pipeline CI
+
