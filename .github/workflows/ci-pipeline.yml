@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout del repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Preparar variables desde .env.example (valores ficticios)
         run: cp .env.example .env
@@ -65,7 +65,7 @@ jobs:
     needs: validar-config
     steps:
       - name: Checkout del repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Construir imágenes con Docker Compose
         run: |
@@ -77,7 +77,7 @@ jobs:
         run: docker save s6-catalogo-api:${IMAGE_TAG} s6-catalogo-frontend:${IMAGE_TAG} | gzip > imagenes.tar.gz
 
       - name: Subir artefacto de imágenes
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: imagenes-docker
           path: imagenes.tar.gz
@@ -92,10 +92,10 @@ jobs:
     needs: build
     steps:
       - name: Checkout del repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Configurar Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -105,7 +105,7 @@ jobs:
           pytest api/tests -v
 
       - name: Descargar imágenes construidas
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v6
         with:
           name: imagenes-docker
 
@@ -141,7 +141,7 @@ jobs:
         servicio: [api, frontend]
     steps:
       - name: Descargar imágenes construidas
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v6
         with:
           name: imagenes-docker
 
@@ -149,7 +149,7 @@ jobs:
         run: gunzip -c imagenes.tar.gz | docker load
 
       - name: Escanear imagen ${{ matrix.servicio }}
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: s6-catalogo-${{ matrix.servicio }}:${{ env.IMAGE_TAG }}
           severity: HIGH,CRITICAL
@@ -168,7 +168,7 @@ jobs:
     environment: simulado-local
     steps:
       - name: Checkout del repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Procedimiento de despliegue que se utilizaría
         run: |
